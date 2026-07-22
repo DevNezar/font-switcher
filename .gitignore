@@ -1,0 +1,10 @@
+# Binaries
+font-switcher
+
+# Go build files
+*.o
+*.a
+*.so
+
+# System files
+.DS_Store
